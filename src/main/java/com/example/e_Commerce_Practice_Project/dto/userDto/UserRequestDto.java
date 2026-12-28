@@ -1,4 +1,4 @@
-package com.example.e_Commerce_Practice_Project.dto;
+package com.example.e_Commerce_Practice_Project.dto.userDto;
 
 import com.example.e_Commerce_Practice_Project.enums.Role;
 import jakarta.validation.constraints.Email;

@@ -1,16 +1,14 @@
 package com.example.e_Commerce_Practice_Project.service;
 
-import com.example.e_Commerce_Practice_Project.dto.UserRequestDto;
-import com.example.e_Commerce_Practice_Project.dto.UserResponseDto;
+import com.example.e_Commerce_Practice_Project.dto.userDto.UserRequestDto;
+import com.example.e_Commerce_Practice_Project.dto.userDto.UserResponseDto;
 import com.example.e_Commerce_Practice_Project.entity.User;
 import com.example.e_Commerce_Practice_Project.enums.Role;
 import com.example.e_Commerce_Practice_Project.exception.ResourceNotFoundException;
 import com.example.e_Commerce_Practice_Project.repository.UserRepository;
-import org.springframework.data.crossstore.ChangeSetPersister;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
-import java.util.Optional;
 import java.util.stream.Collectors;
 
 @Service

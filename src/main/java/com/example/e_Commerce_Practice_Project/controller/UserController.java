@@ -1,10 +1,8 @@
 package com.example.e_Commerce_Practice_Project.controller;
 
-import com.example.e_Commerce_Practice_Project.dto.UserRequestDto;
-import com.example.e_Commerce_Practice_Project.dto.UserResponseDto;
-import com.example.e_Commerce_Practice_Project.entity.User;
+import com.example.e_Commerce_Practice_Project.dto.userDto.UserRequestDto;
+import com.example.e_Commerce_Practice_Project.dto.userDto.UserResponseDto;
 import com.example.e_Commerce_Practice_Project.enums.Role;
-import com.example.e_Commerce_Practice_Project.repository.UserRepository;
 import com.example.e_Commerce_Practice_Project.service.UserService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
@@ -66,8 +64,6 @@ public class UserController {
 
     @DeleteMapping("/{id}")
     public ResponseEntity<String> deleteUserById(@PathVariable Long id){
-
-
 
         userService.deleteUserById(id);
 
